@@ -15,4 +15,9 @@ Welcome to the PROJET_PPE_PHP_GSB wiki!
 
 - Dans phpmyadmin créer la base "gsb" importer ensuite de fichier portant ce nom dans le dossier db du projet.
 
+**Authentification : **
+
+JohnDoe john -> admin
+JaneDoe jane -> utilisateur
+
 
