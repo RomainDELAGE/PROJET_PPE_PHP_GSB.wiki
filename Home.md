@@ -18,6 +18,7 @@ Welcome to the PROJET_PPE_PHP_GSB wiki!
 **Authentification : **
 
 JohnDoe john -> admin
+
 JaneDoe jane -> utilisateur
 
 
